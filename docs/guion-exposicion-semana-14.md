@@ -1,7 +1,7 @@
 # Sprint Review Script — Week 14: CI/CD, Quality Gates & Containerization
 
 **Project:** ComedorUni (`SW707U-CS2-ComedorUni`)  
-**Repository:** https://github.com/francito69/SW707U-CS2-ComedorUni  
+**Repository:** https://github.com/franzinga/SW707U-CS2-ComedorUni  
 **Branch / PR:** `feat/semana14-cicd-quality-gates` → `main` (**PR #3 — Merged**)  
 **Estimated Duration:** 4–5 minutes (Sprint Review format)
 

@@ -3,7 +3,7 @@
 | Metadato | Detalle Oficial |
 |---|---|
 | **Identificador de Línea Base** | `LB-PARCIAL-v1.0` |
-| **Etiqueta Git (Tag)** | [`v1.0`](https://github.com/francito69/SW707U-CS2-ComedorUni/releases/tag/v1.0) / `v1.0.0` |
+| **Etiqueta Git (Tag)** | [`v1.0`](https://github.com/franzinga/SW707U-CS2-ComedorUni/releases/tag/v1.0) / `v1.0.0` |
 | **Rama Principal de Integración** | `main` |
 | **Rama de Desarrollo / Origen** | `franz-branche` |
 | **Fecha de Congelamiento (Baseline Freeze)** | 23 de octubre de 2026 |

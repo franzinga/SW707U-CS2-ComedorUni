@@ -1,5 +1,6 @@
 # ComedorUNI — Sistema de Turnos Virtuales y Colas Inteligentes
 
+[![CI Quality Gates](https://github.com/franzinga/SW707U-CS2-ComedorUni/actions/workflows/ci.yml/badge.svg)](https://github.com/franzinga/SW707U-CS2-ComedorUni/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.141-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
 [![React Native](https://img.shields.io/badge/React%20Native-Expo%2054-black?logo=expo)](https://expo.dev/)
@@ -34,6 +35,17 @@
 ---
 
 ## 🏛️ Arquitectura del Sistema
+
+```mermaid
+flowchart LR
+    Client["React Native / Expo<br/>(Web & Mobile)"] -->|REST + WebSockets| API["FastAPI ASGI<br/>(4+ Workers)"]
+    API -->|"ACID + SELECT FOR UPDATE"| PG[("PostgreSQL 15<br/>Fuente de Verdad")]
+    API -->|"Sesiones, WS Bus & Leader Lock"| RD[("Redis 7")]
+    API -->|"Topic Exchange: comedor"| MQ[["RabbitMQ 3"]]
+    MQ --> M4["M4: Notificaciones Push<br/>(Expo Push)"]
+    MQ --> M5["M5: Trazabilidad Histórica<br/>(Idempotente)"]
+    M5 --> PG
+```
 
 El sistema implementa un **Monolito Modular Asíncrono** respaldado por microservicios de infraestructura:
 

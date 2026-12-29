@@ -6,7 +6,7 @@
 - **Curso actual:** Construcción de Software II (SW707).
 - **Origen:** prototipo desarrollado previamente para el dominio del comedor
   universitario y retomado como producto incremental.
-- **Repositorio:** [francito69/SW707U-CS2-ComedorUni](https://github.com/francito69/SW707U-CS2-ComedorUni).
+- **Repositorio:** [franzinga/SW707U-CS2-ComedorUni](https://github.com/franzinga/SW707U-CS2-ComedorUni).
 - **Equipo SW707:** Franz Joe Inga Champi y Yazid Elio Fernandez Dueñas.
 - **Estado:** prototipo existente en diagnóstico; la línea base `v1.0` parcial debe
   cerrarse con pruebas de negocio, concurrencia y fallos.

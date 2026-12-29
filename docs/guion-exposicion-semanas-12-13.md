@@ -1,6 +1,6 @@
 # Guion de Exposición (Alineado 1-a-1 con `presentacion_semanas_12_13.html`)
 **Estudiante:** Franz Joe Inga Champi — `20231302G`  
-**Pull Request:** https://github.com/francito69/SW707U-CS2-ComedorUni/pull/2
+**Pull Request:** https://github.com/franzinga/SW707U-CS2-ComedorUni/pull/2
 
 ---
 

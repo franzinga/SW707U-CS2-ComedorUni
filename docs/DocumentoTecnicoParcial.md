@@ -4,7 +4,7 @@
 **Semestre Académico:** 2026-II  
 **Institución:** Universidad Nacional de Ingeniería (UNI) — Facultad de Ingeniería Industrial y de Sistemas (FIIS) — Escuela Profesional de Ingeniería de Software  
 **Equipo SW707:** Franz Joe Inga Champi y Yazid Elio Fernandez Dueñas  
-**Repositorio Oficial:** [francito69/SW707U-CS2-ComedorUni](https://github.com/francito69/SW707U-CS2-ComedorUni)  
+**Repositorio Oficial:** [franzinga/SW707U-CS2-ComedorUni](https://github.com/franzinga/SW707U-CS2-ComedorUni)  
 **Versión del Entregable:** v1.0 (Línea Base del Examen Parcial)  
 **Fecha de Corte:** Octubre de 2026  
 
