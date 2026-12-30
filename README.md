@@ -38,12 +38,12 @@
 
 ```mermaid
 flowchart LR
-    Client["React Native / Expo<br/>(Web & Mobile)"] -->|REST + WebSockets| API["FastAPI ASGI<br/>(4+ Workers)"]
-    API -->|"ACID + SELECT FOR UPDATE"| PG[("PostgreSQL 15<br/>Fuente de Verdad")]
-    API -->|"Sesiones, WS Bus & Leader Lock"| RD[("Redis 7")]
+    Client["React Native / Expo (Web y Mobile)"] -->|REST + WebSockets| API["FastAPI ASGI (4+ Workers)"]
+    API -->|"ACID + SELECT FOR UPDATE"| PG[("PostgreSQL 15")]
+    API -->|"Sesiones, WS Bus y Leader Lock"| RD[("Redis 7")]
     API -->|"Topic Exchange: comedor"| MQ[["RabbitMQ 3"]]
-    MQ --> M4["M4: Notificaciones Push<br/>(Expo Push)"]
-    MQ --> M5["M5: Trazabilidad Histórica<br/>(Idempotente)"]
+    MQ --> M4["M4: Notificaciones Push"]
+    MQ --> M5["M5: Trazabilidad Idempotente"]
     M5 --> PG
 ```
 
